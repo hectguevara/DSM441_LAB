@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".TableRegistroActivity">
+
+  <TableLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:stretchColumns="1"
+      android:padding="16dp">
+
+    <TableRow>
+      <TextView android:text="Nombre"/>
+      <EditText android:hint="Ingrese nombre"/>
+    </TableRow>
+
+    <TableRow>
+      <TextView android:text="Apellido"/>
+      <EditText android:hint="Ingrese apellido"/>
+    </TableRow>
+
+    <TableRow>
+      <TextView android:text="Correo"/>
+      <EditText android:hint="ejemplo@mail.com" android:inputType="textEmailAddress"/>
+    </TableRow>
+
+    <TableRow>
+      <TextView android:text="Contraseña"/>
+      <EditText android:hint="*****" android:inputType="textPassword"/>
+    </TableRow>
+
+    <TableRow>
+      <TextView android:text="Género"/>
+      <RadioGroup android:orientation="horizontal">
+        <RadioButton android:text="Masculino"/>
+        <RadioButton android:text="Femenino"/>
+      </RadioGroup>
+    </TableRow>
+
+    <TableRow>
+      <CheckBox android:text="Aceptar términos y condiciones"/>
+    </TableRow>
+
+    <TableRow>
+      <Button android:text="Registrar"/>
+    </TableRow>
+  </TableLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
